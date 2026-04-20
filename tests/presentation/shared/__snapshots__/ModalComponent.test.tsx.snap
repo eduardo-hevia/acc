@@ -1,0 +1,3 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Pruebas en <ModalComponent /> Test para validar que el componente se muestre como es esperado 1`] = `<div />`;

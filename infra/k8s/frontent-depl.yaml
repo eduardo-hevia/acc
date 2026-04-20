@@ -1,0 +1,32 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata: 
+  name: frontend-template-depl
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app:  frontend-template
+  template:
+    metadata:
+      labels:
+        app: frontend-template
+    spec:
+      # hostname:  frontend-template
+      containers:
+        - name: frontend-template
+          image: serviciosnuevos/frontend-template:latest
+          imagePullPolicy: Never
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: frontend-template-srv
+spec:
+  selector:
+    app: frontend-template
+  ports:
+    - name: frontend-template
+      protocol: TCP
+      port: 80
+      targetPort: 80

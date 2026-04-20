@@ -1,0 +1,21 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: frontend-template-srv-ingress
+spec:
+  ingressClassName: nginx
+  tls:
+    - hosts:
+        - frontend-template.dev
+      secretName: frontend-template.ssl
+  rules:
+  - host: frontend-template.dev # This host should be included if K8S is running locally
+    http:
+      paths:
+        - path: "/"
+          pathType: Prefix
+          backend:
+            service:
+              name: frontend-template-srv
+              port:
+                number: 80

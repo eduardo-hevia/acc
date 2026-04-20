@@ -1,0 +1,17 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Pruebas en <AuthLayout/> Test para validar que el componete se muestre como es esperado 1`] = `
+<div>
+  <div
+    class="container-fluid row flex flex-column align-items-center justify-content-center m-0 p-4 p-md-0"
+    style="min-height: 100vh;"
+  >
+    <div
+      class="box-shadow col-3"
+    >
+       
+      salida
+    </div>
+  </div>
+</div>
+`;

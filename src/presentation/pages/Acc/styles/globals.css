@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{
+  /* ── Enhanced Palette ── */
+  --corp-bg: #f8fafc;
+  --navy: #0f172a;
+  --navy-light: #1e293b;
+  --teal: #0d9488;
+  --teal-dk: #0f766e;
+  --teal-lt: #2dd4bf;
+  --teal-pale: #f0fdfa;
+  --gold: #eab308;
+  --gold-dk: #ca8a04;
+  --pink: #db2777;
+  --white: #ffffff;
+
+  /* ── Modern Grays ── */
+  --gray-50: #f8fafc;
+  --gray-100: #f1f5f9;
+  --gray-200: #e2e8f0;
+  --gray-300: #cbd5e1;
+  --gray-400: #94a3b8;
+  --gray-500: #64748b;
+  --gray-600: #475569;
+  --gray-700: #334155;
+  --gray-800: #1e293b;
+  --gray-900: #0f172a;
+
+  /* ── UI Tokens ── */
+  --font: 'Poppins', system-ui, -apple-system, sans-serif;
+  --radius-lg: 24px;
+  --radius-md: 16px;
+  --radius-sm: 12px;
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  
+  --topbar-h: 70px;
+  --sidebar-w: 260px;
+}
+
+*{ box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font);
+  background-color: var(--corp-bg);
+  background-image: 
+    radial-gradient(at 0% 0%, hsla(173,80%,95%,1) 0, transparent 50%), 
+    radial-gradient(at 50% 0%, hsla(180,100%,98%,1) 0, transparent 50%),
+    radial-gradient(at 100% 0%, hsla(45,100%,96%,1) 0, transparent 50%);
+  color: var(--gray-800);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* Scrollbar Modernization */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { 
+  background: var(--gray-300); 
+  border-radius: 10px; 
+  border: 2px solid var(--corp-bg);
+}
+::-webkit-scrollbar-thumb:hover { background: var(--gray-400); }
+
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes slideUp { from { opacity: 0; transform: translateY(15px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes spin { to { transform: rotate(360deg); } }
+
